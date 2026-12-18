@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- The game itself: the client's own page (source/index.html: their stylesheet and icon links, their canvas and their
+     classic scripts assets.js + game.js, copied in at build time by vite.gamebull.config.ts, unchanged, plus
+     gb/client-hooks.js after their game.js), then the GameBull shell. Loaded by index.html in a frame filling the page
+     (their CSS fits their 9:16 canvas to it). -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>渋谷横丁 DASH！</title>
+<link rel="stylesheet" href="style.css?v=1">
+<link rel="icon" href="images/icon.png">
+<link rel="apple-touch-icon" href="images/icon.png">
+  <script type="module" crossorigin src="./gb/app-IWfn9g0P.js"></script>
+  <link rel="modulepreload" crossorigin href="./gb/nozoom-BD6Rl4oN.js">
+  <link rel="stylesheet" crossorigin href="./gb/app-CsUlhu5q.css">
+</head>
+<body>
+<canvas width="900" height="1600" aria-label="渋谷横丁 DASH！　タップで前進、スワイプか矢印キーで移動"></canvas>
+<script src="assets.js?v=1"></script>
+<script src="game.js?v=1"></script>
+<script src="gb/client-hooks.js?v=1"></script>
+<div id="gb-root"></div>
+</body>
+</html>
